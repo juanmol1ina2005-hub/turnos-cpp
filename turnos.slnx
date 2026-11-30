@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="turnos.vcxproj" Id="83daa8ad-a679-4b7a-807e-a6108cd4575b" />
+</Solution>
